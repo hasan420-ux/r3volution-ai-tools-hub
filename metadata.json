@@ -1,0 +1,8 @@
+{
+  "name": "Copy of R3volution AD Services AI",
+  "description": "Premium Digital Media Marketing Agency AI Hub & Portfolio for Frankie Washington.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
